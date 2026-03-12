@@ -1,0 +1,26 @@
+from extract.models.chapter import Chapter
+
+CHAPTERS = {
+    "00": Chapter(id="00", name="DISEÑOS"),
+    "01": Chapter(id="01", name="EXCAVACIONES Y LLENOS"),
+    "02": Chapter(id="02", name="FUNDACIONES Y MUROS DE CONTENCION"),
+    "03": Chapter(id="03", name="ESTRUCTURA"),
+    "04": Chapter(id="04", name="ACERO DE REFUERZO"),
+    "05": Chapter(id="05", name="MAMPOSTERIA"),
+    "06": Chapter(id="06", name="IMPERMEABILIZACIONES Y FILTROS"),
+    "07": Chapter(id="07", name="CUBIERTAS Y CIELOS FALSOS"),
+    "08": Chapter(id="08", name="INSTALACIONES ELECTRICAS"),
+    "09": Chapter(id="09", name="INSTALACIONES HIDROSANITARIAS"),
+    "10": Chapter(id="10", name="PUERTAS, CERRADURAS Y NOMENCLATURA"),
+    "11": Chapter(id="11", name="REVOQUES Y RESANES"),
+    "12": Chapter(id="12", name="PISOS ENCHAPES Y ZOCALOS"),
+    "13": Chapter(id="13", name="CARPINTERIA"),
+    "14": Chapter(id="14", name="PINTURA Y ENLUCIDOS"),
+    "15": Chapter(id="15", name="APARATOS SANITARIOS Y ACCESORIOS"),
+    "16": Chapter(id="16", name="EQUIPOS ESPECIALES"),
+    "17": Chapter(id="17", name="ASEO"),
+    "18": Chapter(id="18", name="EQUIPOS"),
+    "19": Chapter(id="19", name="OBRAS PROVISIONALES"),
+    "20": Chapter(id="20", name="URBANISMO"),
+    "21": Chapter(id="21", name="CONTRATOS"),
+}
