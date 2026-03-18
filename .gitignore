@@ -43,3 +43,9 @@ ENV/
 
 # OS files
 .DS_Store
+
+# ai
+.claude/
+
+# Data
+data/
