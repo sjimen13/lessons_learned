@@ -49,3 +49,4 @@ ENV/
 
 # Data
 data/
+local_db/
